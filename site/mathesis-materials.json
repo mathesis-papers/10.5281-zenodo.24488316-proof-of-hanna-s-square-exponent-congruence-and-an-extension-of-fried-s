@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "hanna-square-exponent-and-related-congruences",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/hanna-square-exponent-and-related-congruences",
-  "site_url": "https://papers.trureturing.org/hanna-square-exponent-and-related-congruences/",
   "doi": "10.5281/zenodo.24488317",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/hanna-square-exponent-and-related-congruences",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/hanna-square-exponent-and-related-congruences/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "hanna-square-exponent-and-related-congruences"
 }
